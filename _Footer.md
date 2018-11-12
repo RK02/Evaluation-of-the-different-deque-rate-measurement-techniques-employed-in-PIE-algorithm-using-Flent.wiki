@@ -142,7 +142,7 @@ Graphs:
 1. For tcp_5up
 
    Parameter : Average Deque Rate
-   https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_deq.png
+   ![khgfg](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_deq.png)
    
    Parameter : Delay
-   https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_del.png
+   ![lkjhgkjhhghj](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_del.png)
