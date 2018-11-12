@@ -136,4 +136,6 @@ deque(Packet packet) {
 \
    PART B:\
                     PIE->dq_count_ -= DQ_THRESHOLD;\
-\
+
+Graphs:
+
