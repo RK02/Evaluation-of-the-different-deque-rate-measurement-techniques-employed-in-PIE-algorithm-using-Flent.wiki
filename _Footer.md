@@ -1,7 +1,7 @@
 # Evaluation of the different average deque rate measurement techniques employed in PIE algorithm using Flent
 
 ## Pseudocode (PIE Deque Rate Estimation):
-
+```tex
 deque(Packet packet) {
         //Start a measurement if we have enough data in the queue
         if (queue_.byte_length() >= DQ_THRESHOLD &&
@@ -40,13 +40,13 @@ deque(Packet packet) {
             }
         }
     }
-
+```
 1. Linux Implementation of PIE AQM
 
 1.1 Version 1
-
-   PART A:
 ```tex
+\subsection{PIE Paper Implementation of PIE AQM - Version 1}
+   PART A:
    dq_rate = PIE->dq_count_/dq_time;
    if (PIE->avg_dq_rate_ == 0) {
        PIE->avg_dq_rate_ = dq_rate;
