@@ -11,7 +11,7 @@ deque(Packet packet) {
                PIE->measurement_start_ = now;
                PIE->dq_count_ = 0;
         }
-```
+
         //Dequeue rate estimation
         if (PIE->in_measurement_ == TRUE) {
              PIE->dq_count_ = packet.size() + PIE->dq_count_;
@@ -41,7 +41,7 @@ deque(Packet packet) {
             }
         }
     }
-
+```
 1. Linux Implementation of PIE AQM
 
 1.1 Version 1
