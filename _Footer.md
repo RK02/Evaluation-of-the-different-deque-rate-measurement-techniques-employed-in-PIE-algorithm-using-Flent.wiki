@@ -139,3 +139,7 @@ deque(Packet packet) {
 
 Graphs:
 
+1. For tcp_5up
+
+   Parameter : Average Deque Rate
+   /Users/rk/Desktop/gagagaga/tcp_5up_deq.png
