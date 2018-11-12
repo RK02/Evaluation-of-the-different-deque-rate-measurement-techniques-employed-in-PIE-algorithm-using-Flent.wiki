@@ -43,7 +43,7 @@ deque(Packet packet) {
 ```
 1. Linux Implementation of PIE AQM
 
-..1.1 Version 1
+   1.1 Version 1
 
    PART A:
    dq_rate = PIE->dq_count_/dq_time;
