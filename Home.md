@@ -18,22 +18,22 @@ deque(Packet packet) {
              if ( PIE->dq_count_ >= DQ_THRESHOLD) {
                dq_time = now - PIE->measurement_start_;
                
-               ++++++++++++++++++++++++++++++++++++++++++
-               +                                        +
-               +                 PART A                 +
-               +                                        +
-               ++++++++++++++++++++++++++++++++++++++++++
+               /*****************************************/
+               /*                                       */
+               /*                 PART A                */
+               /*                                       */
+               /*****************************************/
 
                //Setting the course of action for measurement cycle on the packet deque to follow
                if (queue_.byte_length() < DQ_THRESHOLD) {
                    PIE->in_measurement_ = FALSE;
                 } else {
 
-               ++++++++++++++++++++++++++++++++++++++++++
-               +                                        +
-               +                 PART B                 +
-               +                                        +
-               ++++++++++++++++++++++++++++++++++++++++++
+               /*****************************************/
+               /*                                       */
+               /*                 PART B                */
+               /*                                       */
+               /*****************************************/
 
                     PIE->measurement_start_ = now;
                 }
@@ -42,8 +42,8 @@ deque(Packet packet) {
     }
 ```
 
-_**Listed below are the different implementations of the Average Deque Rate Calculation:**_
-()
+_**Listed below are the different implementations of the Average Deque Rate Calculation:**_\
+_(Different variations of the code snippets Part A & Part B in the aforementioned pseudocode give us different measurements of the average deque rate and queue delay.)_
 1. Linux Implementation of PIE AQM
 
    1.1 Version 1
