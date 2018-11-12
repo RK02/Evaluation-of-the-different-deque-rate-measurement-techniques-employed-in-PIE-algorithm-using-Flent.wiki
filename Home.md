@@ -30,11 +30,11 @@ deque(Packet packet) {
                 PIE->in_measurement_ = FALSE;
             } else {
 
-            /*****************************************/
-            /*                                       */
-            /*                 PART B                */
-            /*                                       */
-            /*****************************************/
+                /*****************************************/
+                /*                                       */
+                /*                 PART B                */
+                /*                                       */
+                /*****************************************/
 
                 PIE->measurement_start_ = now;
             }
@@ -44,7 +44,7 @@ deque(Packet packet) {
 ```
 
 _**Listed below are the different implementations of the Average Deque Rate Calculation:**_\
-_(Different variations of the code snippets Part A & Part B in the aforementioned pseudocode give us different measurements of the average deque rate and queue delay.)_\
+_(Different variations of the code snippets Part A & Part B in the aforementioned pseudocode give us different measurements of the average deque rate and queue delay.)_
 
 ### 1. Linux Implementation of PIE AQM - Version 1
 
