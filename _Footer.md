@@ -45,95 +45,95 @@ deque(Packet packet) {
 
 1.1 Version 1
 
-   PART A:
+   PART A:\
                dq_rate = PIE->dq_count_/dq_time;\
                if (PIE->avg_dq_rate_ == 0) {\
                    PIE->avg_dq_rate_ = dq_rate;\
-               } else {
-                   weight = 1/8;
-                   PIE->avg_dq_rate_ = dq_rate * weight +
-                      PIE->avg_dq_rate_ * (1 - weight);
-               }
-
-   PART B:
-               PIE->dq_count_ = 0;
-
-1.2 Version 2
-
-   PART A:
-               dq_rate = PIE->dq_count_/dq_time;
-               if (PIE->avg_dq_rate_ == 0) {
-                   PIE->avg_dq_rate_ = dq_rate;
-               } else {
-                   weight = 1/8;
-                   PIE->avg_dq_rate_ = dq_rate * weight +
-                      PIE->avg_dq_rate_ * (1 - weight);
-               }
-
-   PART B:
-                    PIE->dq_count_ -= DQ_THRESHOLD;
-
-2. PIE Paper Implementation of PIE AQM
-
-2.1 Version 1
-
-   PART A:
-               dq_rate = PIE->dq_count_/dq_time;
-               if (PIE->avg_dq_rate_ == 0) {
-                   PIE->avg_dq_rate_ = dq_rate;
-               } else {
-                   weight = 1/4;
-                   PIE->avg_dq_rate_ = dq_rate * weight +
-                      PIE->avg_dq_rate_ * (1 - weight);
-               }
-
-   PART B:
-               PIE->dq_count_ = 0;
-
-2.2 Version 2
-
-   PART A:
-               dq_rate = PIE->dq_count_/dq_time;
-               if (PIE->avg_dq_rate_ == 0) {
-                   PIE->avg_dq_rate_ = dq_rate;
-               } else {
-                   weight = 1/4;
-                   PIE->avg_dq_rate_ = dq_rate * weight +
-                      PIE->avg_dq_rate_ * (1 - weight);
-               }
-
-   PART B:
-                    PIE->dq_count_ -= DQ_THRESHOLD;
-
-3. RFC Implementation of PIE AQM
-
-3.1 Version 1
-
-   PART A:
-               if (PIE->avg_dq_time_ == 0) {
-                   PIE->avg_dq_time_ = dq_time;
-               } else {
-                   weight = DQ_THRESHOLD/2^16;
-                   PIE->avg_dq_time_ = dq_time * weight +
-                      PIE->avg_dq_time_ * (1 - weight);
-               }
-               PIE->avg_dq_rate_ = DQ_THRESHOLD/PIE->avg_dq_time_;
-
-   PART B:
-               PIE->dq_count_ = 0;
-
-3.2 Version 2
-
-   PART A:
-               if (PIE->avg_dq_time_ == 0) {
-                   PIE->avg_dq_time_ = dq_time;
-               } else {
-                   weight = DQ_THRESHOLD/2^16;
-                   PIE->avg_dq_time_ = dq_time * weight +
-                      PIE->avg_dq_time_ * (1 - weight);
-               }
-               PIE->avg_dq_rate_ = DQ_THRESHOLD/PIE->avg_dq_time_;
-
-   PART B:
-                    PIE->dq_count_ -= DQ_THRESHOLD;
-
+               } else {\
+                   weight = 1/8;\
+                   PIE->avg_dq_rate_ = dq_rate * weight +\
+                      PIE->avg_dq_rate_ * (1 - weight);\
+               }\
+\
+   PART B:\
+               PIE->dq_count_ = 0;\
+\
+1.2 Version 2\
+\
+   PART A:\
+               dq_rate = PIE->dq_count_/dq_time;\
+               if (PIE->avg_dq_rate_ == 0) {\
+                   PIE->avg_dq_rate_ = dq_rate;\
+               } else {\
+                   weight = 1/8;\
+                   PIE->avg_dq_rate_ = dq_rate * weight +\
+                      PIE->avg_dq_rate_ * (1 - weight);\
+               }\
+\
+   PART B:\
+                    PIE->dq_count_ -= DQ_THRESHOLD;\
+\
+2. PIE Paper Implementation of PIE AQM\
+\
+2.1 Version 1\
+\
+   PART A:\
+               dq_rate = PIE->dq_count_/dq_time;\
+               if (PIE->avg_dq_rate_ == 0) {\
+                   PIE->avg_dq_rate_ = dq_rate;\
+               } else {\
+                   weight = 1/4;\
+                   PIE->avg_dq_rate_ = dq_rate * weight +\
+                      PIE->avg_dq_rate_ * (1 - weight);\
+               }\
+\
+   PART B:\
+               PIE->dq_count_ = 0;\
+\
+2.2 Version 2\
+\
+   PART A:\
+               dq_rate = PIE->dq_count_/dq_time;\
+               if (PIE->avg_dq_rate_ == 0) {\
+                   PIE->avg_dq_rate_ = dq_rate;\
+               } else {\
+                   weight = 1/4;\
+                   PIE->avg_dq_rate_ = dq_rate * weight +\
+                      PIE->avg_dq_rate_ * (1 - weight);\
+               }\
+\
+   PART B:\
+                    PIE->dq_count_ -= DQ_THRESHOLD;\
+\
+3. RFC Implementation of PIE AQM\
+\
+3.1 Version 1\
+\
+   PART A:\
+               if (PIE->avg_dq_time_ == 0) {\
+                   PIE->avg_dq_time_ = dq_time;\
+               } else {\
+                   weight = DQ_THRESHOLD/2^16;\
+                   PIE->avg_dq_time_ = dq_time * weight +\
+                      PIE->avg_dq_time_ * (1 - weight);\
+               }\
+               PIE->avg_dq_rate_ = DQ_THRESHOLD/PIE->avg_dq_time_;\
+\
+   PART B:\
+               PIE->dq_count_ = 0;\
+\
+3.2 Version 2\
+\
+   PART A:\
+               if (PIE->avg_dq_time_ == 0) {\
+                   PIE->avg_dq_time_ = dq_time;\
+               } else {\
+                   weight = DQ_THRESHOLD/2^16;\
+                   PIE->avg_dq_time_ = dq_time * weight +\
+                      PIE->avg_dq_time_ * (1 - weight);\
+               }\
+               PIE->avg_dq_rate_ = DQ_THRESHOLD/PIE->avg_dq_time_;\
+\
+   PART B:\
+                    PIE->dq_count_ -= DQ_THRESHOLD;\
+\
