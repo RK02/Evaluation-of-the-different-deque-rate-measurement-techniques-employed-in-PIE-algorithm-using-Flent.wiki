@@ -2,6 +2,7 @@
 
 ## Pseudocode:
 
+```c_cpp
 deque(Packet packet) {
         //Start a measurement if we have enough data in the queue
         if (queue_.byte_length() >= DQ_THRESHOLD &&
@@ -10,7 +11,7 @@ deque(Packet packet) {
                PIE->measurement_start_ = now;
                PIE->dq_count_ = 0;
         }
-
+```
         //Dequeue rate estimation
         if (PIE->in_measurement_ == TRUE) {
              PIE->dq_count_ = packet.size() + PIE->dq_count_;
