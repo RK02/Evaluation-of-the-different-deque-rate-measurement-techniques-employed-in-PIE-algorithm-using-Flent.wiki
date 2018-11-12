@@ -142,7 +142,23 @@ Graphs:
 1. For tcp_5up
 
    Parameter : Average Deque Rate
-   ![khgfg](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_deq.png)
+   ![Average Deque Rate Comparison across different versions of PIE for tcp_5up](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_deq.png)
    
    Parameter : Delay
-   ![lkjhgkjhhghj](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_del.png)
+   ![Queue Delay Comparison across different versions of PIE for tcp_5up](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_5up_del.png)
+
+2. For tcp_50up
+
+   Parameter : Average Deque Rate
+   ![Average Deque Rate Comparison across different versions of PIE for tcp_50up](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_50up_deq.png)
+   
+   Parameter : Delay
+   ![Queue Delay Comparison across different versions of PIE for tcp_50up](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_50up_del.png)
+
+3. For tcp_50udp
+
+   Parameter : Average Deque Rate
+   ![Average Deque Rate Comparison across different versions of PIE for tcp_50udp](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_50udp_deq.png)
+   
+   Parameter : Delay
+   ![Queue Delay Comparison across different versions of PIE for tcp_50udp](https://github.com/RK02/Evaluation-of-the-different-deque-rate-measurement-techniques-employed-in-PIE-algorithm-using-Flent/blob/master/Results/tcp_50udp_del.png)
