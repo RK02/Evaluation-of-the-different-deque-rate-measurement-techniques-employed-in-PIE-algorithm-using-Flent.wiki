@@ -1,7 +1,6 @@
 # Evaluation of the different average deque rate measurement techniques employed in PIE algorithm using Flent
 
 ## Pseudocode:
-
 ```c_cpp
 deque(Packet packet) {
         //Start a measurement if we have enough data in the queue
