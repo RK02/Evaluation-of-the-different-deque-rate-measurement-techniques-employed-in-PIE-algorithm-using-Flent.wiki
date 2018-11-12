@@ -45,16 +45,17 @@ deque(Packet packet) {
 
 1.1 Version 1
 
-   PART A:\
-               dq_rate = PIE->dq_count_/dq_time;\
-               if (PIE->avg_dq_rate_ == 0) {\
-                   PIE->avg_dq_rate_ = dq_rate;\
-               } else {\
-                   weight = 1/8;\
-                   PIE->avg_dq_rate_ = dq_rate * weight +\
-                      PIE->avg_dq_rate_ * (1 - weight);\
-               }\
-\
+   PART A:
+```c_cpp
+               dq_rate = PIE->dq_count_/dq_time;
+               if (PIE->avg_dq_rate_ == 0) {
+                   PIE->avg_dq_rate_ = dq_rate;
+               } else {
+                   weight = 1/8;
+                   PIE->avg_dq_rate_ = dq_rate * weight +
+                      PIE->avg_dq_rate_ * (1 - weight);
+               }
+```
    PART B:\
                PIE->dq_count_ = 0;\
 \
