@@ -43,9 +43,8 @@ deque(Packet packet) {
 ```
 1. Linux Implementation of PIE AQM
 
-1.1 Version 1
-```tex
-\subsection{PIE Paper Implementation of PIE AQM - Version 1}
+..1.1 Version 1
+
    PART A:
    dq_rate = PIE->dq_count_/dq_time;
    if (PIE->avg_dq_rate_ == 0) {
